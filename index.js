@@ -106,7 +106,7 @@ const HARDCODED_LOCATIONS = [
   {
     place: "Spirit",
     meaning: "spirit",
-    coaches: ["dima_dubinin", "fitfrol", "Lokatororator"],
+    coaches: ["dima_dubinin", "fitfrol", "e_katrin_al", "Lokatororator"],
   },
   {
     place: "YouCan",
