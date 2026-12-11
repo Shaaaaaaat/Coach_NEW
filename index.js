@@ -44,6 +44,7 @@ const allowedUsers = [
   "Shaaaaaaat",
   "kapitanstar_coach",
   "fitfrol",
+  "EvgeniyaKutsik",
   "Gshakhnazarov",
   "dima_dubinin",
   "e_katrin_al",
@@ -106,7 +107,7 @@ const HARDCODED_LOCATIONS = [
   {
     place: "Spirit",
     meaning: "spirit",
-    coaches: ["dima_dubinin", "fitfrol", "e_katrin_al", "Lokatororator"],
+    coaches: ["dima_dubinin", "fitfrol", "EvgeniyaKutsik", "e_katrin_al", "Lokatororator"],
   },
   {
     place: "YouCan",
